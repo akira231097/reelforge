@@ -2,6 +2,7 @@
 
 _An AI pipeline that forges scroll-stopping vertical reels from talking-head video._
 
+[![CI](https://github.com/akira231097/reelforge/actions/workflows/ci.yml/badge.svg)](https://github.com/akira231097/reelforge/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Gemini](https://img.shields.io/badge/LLM-Google%20Gemini-8E75B2)
