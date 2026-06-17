@@ -9,6 +9,8 @@ _An AI pipeline that forges scroll-stopping vertical reels from talking-head vid
 ![FFmpeg](https://img.shields.io/badge/media-FFmpeg-007808)
 ![MediaPipe](https://img.shields.io/badge/vision-MediaPipe-FF6F00)
 
+> 📐 **[Architecture diagram & design deep-dive →](docs/DESIGN.md)**
+
 ## Overview
 
 ReelForge takes a single speaker clip (a podcast cut, an interview, a webinar moment) plus its word-level transcript and automatically produces a polished, captioned, color-graded, music-scored **9:16 short** — the kind of clip you'd post to TikTok, Reels, or Shorts. It plans the edit with a vision LLM, generates or sources B-roll, tracks the speaker's face for dynamic zoom, renders kinetic captions, masters the audio, grades the color, scores it with ducked music, and finally **grades its own output** with an AI quality check.
