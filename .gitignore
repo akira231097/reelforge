@@ -1,0 +1,50 @@
+# Secrets / local config
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Media (large binaries — supply your own; never committed)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.mp3
+*.wav
+
+# Pipeline working files / outputs
+temp/
+temp_*.mp4
+output.mp4
+final_reel.mp4
+final_with_music.mp4
+assets/segment_*.mp4
+assets/music/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+# Core
+pydantic>=2.0
+requests>=2.31
+
+# AI / generation
+google-genai>=0.3
+openai>=1.40
+
+# Vision / media
+moviepy>=1.0
+pillow>=10.0
+mediapipe>=0.10
+opencv-python>=4.8
+numpy>=1.24
+
+# Note: FFmpeg must be installed separately and available on your PATH.
